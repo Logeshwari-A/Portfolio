@@ -1,0 +1,35 @@
+export const theme = {
+  colors: {
+    background: "#F6F6F4",
+    surface: "#FFFFFF",
+    primary: "#111111",
+    secondary: "#525252",
+    muted: "#F1F1EE",
+    mutedForeground: "#6B6B67",
+    border: "#E7E7E3",
+    accent: "#1E1E1E",
+    heading: "#0F0F0E",
+    subheading: "#3D3D3A",
+  },
+  spacing: {
+    xs: 8,
+    sm: 12,
+    md: 16,
+    lg: 22,
+    xl: 32,
+    xxl: 44,
+  },
+  radius: {
+    sm: 10,
+    md: 14,
+    lg: 18,
+    round: 999,
+  },
+  typography: {
+    sectionLabel: 11,
+    body: 16,
+    heading: 28,
+    title: 20,
+    small: 14,
+  },
+};
